@@ -8,6 +8,8 @@
 
 - `npm run dev`: servidor de desenvolvimento em http://localhost:3000.
 - `npm run build` / `npm run start`: build e execução em produção.
+- `npm run lint`: verifica o código com o ESLint.
+- `npm run format`: formata o código com o Prettier (`npm run format:check` apenas verifica).
 
 ## Diretrizes
 
